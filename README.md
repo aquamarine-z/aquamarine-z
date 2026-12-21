@@ -88,9 +88,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aquamarine-z&show_icons=true&hide_border=false&border_radius=14&bg_color=135%2C161128%2C23173C&border_color=A78BFA&title_color=C4B5FD&text_color=F5F3FF&icon_color=E879F9&ring_color=C084FC" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=aquamarine-z&show_icons=true&hide_border=false&border_radius=14&bg_color=135%2CFAF5FF%2CF5F3FF&border_color=DDD6FE&title_color=7C3AED&text_color=2E1065&icon_color=A855F7&ring_color=C084FC" />
-    <img src="https://github-readme-stats.vercel.app/api?username=aquamarine-z&show_icons=true&hide_border=false&border_radius=14&bg_color=135%2CFAF5FF%2CF5F3FF&border_color=DDD6FE&title_color=7C3AED&text_color=2E1065&icon_color=A855F7&ring_color=C084FC" height="175" alt="aquamarine-z GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aquamarine-z&show_icons=true&hide_border=false&border_radius=14&card_width=495&bg_color=135%2C161128%2C23173C&border_color=A78BFA&title_color=C4B5FD&text_color=F5F3FF&icon_color=E879F9&ring_color=C084FC" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=aquamarine-z&show_icons=true&hide_border=false&border_radius=14&card_width=495&bg_color=135%2CFAF5FF%2CF5F3FF&border_color=DDD6FE&title_color=7C3AED&text_color=2E1065&icon_color=A855F7&ring_color=C084FC" />
+    <img src="https://github-readme-stats.vercel.app/api?username=aquamarine-z&show_icons=true&hide_border=false&border_radius=14&card_width=495&bg_color=135%2CFAF5FF%2CF5F3FF&border_color=DDD6FE&title_color=7C3AED&text_color=2E1065&icon_color=A855F7&ring_color=C084FC" height="175" alt="aquamarine-z GitHub Stats" />
   </picture>
   &nbsp;
   <picture>

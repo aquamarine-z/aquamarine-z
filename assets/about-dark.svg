@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="104" viewBox="0 0 720 104">
+  <style>
+    .row {
+      font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 14.5px;
+      fill: #D8D4E8;
+      letter-spacing: 0.15px;
+    }
+    .star {
+      fill: #C4B5FD;
+    }
+    .key {
+      font-weight: 600;
+      fill: #F5F3FF;
+    }
+    .link {
+      font-weight: 600;
+      fill: #C4B5FD;
+      text-decoration: underline;
+    }
+  </style>
+  <text x="24" y="25" class="row"><tspan class="star">✦</tspan>  <tspan class="key">Endless Exploration</tspan> — Always chasing fascinating new technologies and creative frameworks.</text>
+  <text x="24" y="57" class="row"><tspan class="star">✦</tspan>  <tspan class="key">Aesthetic Driven</tspan> — Injecting vibrant colors, smooth interactions, and life into every line of code.</text>
+  <text x="24" y="89" class="row"><tspan class="star">✦</tspan>  <tspan class="key">Capturing Sparks</tspan> — Sharing thoughts and fleeting inspirations on <tspan class="link">主页 - Aqua</tspan>.</text>
+</svg>

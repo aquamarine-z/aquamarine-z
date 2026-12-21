@@ -49,9 +49,13 @@
 ʕ•́ᴥ•̀ʔっ Hello there! I'm a **Front-End / Full-Stack Developer** in love with where tech meets design.
 
 <p align="center">
-  ✦ <strong>Endless Exploration</strong> — Always chasing fascinating new technologies and creative frameworks.<br>
-  ✦ <strong>Aesthetic Driven</strong> — Injecting vibrant colors, smooth interactions, and life into every line of code.<br>
-  ✦ <strong>Capturing Sparks</strong> — Sharing thoughts and fleeting inspirations on <a href="https://blog.aquamarinez.com/"><strong>主页 - Aqua</strong></a>.
+  <a href="https://blog.aquamarinez.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+      <img src="./assets/about-light.svg" width="720" alt="Endless Exploration, Aesthetic Driven, Capturing Sparks" />
+    </picture>
+  </a>
 </p>
 
 <br>

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="120" viewBox="0 0 888 120">
+  <defs>
+    <linearGradient id="pillBgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19132C" />
+      <stop offset="100%" stop-color="#24193D" />
+    </linearGradient>
+    <linearGradient id="pillBorderDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.8" />
+      <stop offset="65%" stop-color="#C084FC" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#F0ABFC" stop-opacity="0.75" />
+    </linearGradient>
+    <linearGradient id="v1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+    <linearGradient id="v2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#C4B5FD" />
+    </linearGradient>
+    <linearGradient id="v3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9333EA" />
+      <stop offset="100%" stop-color="#D8B4FE" />
+    </linearGradient>
+    <linearGradient id="v4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#E879F9" />
+    </linearGradient>
+    <linearGradient id="v5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C026D3" />
+      <stop offset="100%" stop-color="#F472B6" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .label {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      fill: #F5F3FF;
+      text-anchor: middle;
+      letter-spacing: 0.35px;
+    }
+    .icon-txt {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 9px;
+      font-weight: 700;
+      fill: #FFFFFF;
+      text-anchor: middle;
+    }
+  </style>
+
+  <!-- Row 1 -->
+  <g transform="translate(95, 14)">
+    <rect width="144" height="40" rx="20" fill="url(#pillBgDark)" stroke="url(#pillBorderDark)" stroke-width="1" />
+    <circle cx="21" cy="20" r="12.5" fill="url(#v1)" />
+    <rect x="14" y="13" width="14" height="14" rx="2.8" fill="none" stroke="#FFFFFF" stroke-width="1.35" />
+    <text x="21" y="23.2" class="icon-txt">TS</text>
+    <text x="86" y="24.5" class="label">TypeScript</text>
+  </g>
+
+  <g transform="translate(253, 14)">
+    <rect width="108" height="40" rx="20" fill="url(#pillBgDark)" stroke="url(#pillBorderDark)" stroke-width="1" />
+    <circle cx="21" cy="20" r="12.5" fill="url(#v2)" />
+    <g transform="translate(21, 20)" fill="none" stroke="#FFFFFF" stroke-width="1.25">
+      <ellipse rx="7.8" ry="3.1" />
+      <ellipse rx="7.8" ry="3.1" transform="rotate(60)" />
+      <ellipse rx="7.8" ry="3.1" transform="rotate(120)" />
+      <circle r="1.5" fill="#FFFFFF" stroke="none" />
+    </g>
+    <text x="68" y="24.5" class="label">React</text>
+  </g>
+
+  <g transform="translate(375, 14)">
+    <rect width="112" height="40" rx="20" fill="url(#pillBgDark)" stroke="url(#pillBorderDark)" stroke-width="1" />
+    <circle cx="21" cy="20" r="12.5" fill="url(#v3)" />
+    <path d="M13 14.5 L16.6 14.5 L21 22.1 L25.4 14.5 L29 14.5 L21 28 Z" fill="#FFFFFF" />
+    <path d="M16.6 14.5 L19.2 14.5 L21 17.6 L22.8 14.5 L25.4 14.5 L21 22.1 Z" fill="#FFFFFF" fill-opacity="0.55" />
+    <text x="70" y="24.5" class="label">Vue.js</text>
+  </g>
+
+  <g transform="translate(501, 14)">
+    <rect width="154" height="40" rx="20" fill="url(#pillBgDark)" stroke="url(#pillBorderDark)" stroke-width="1" />
+    <circle cx="21" cy="20" r="12.5" fill="url(#v4)" />
+    <path d="M14 18.6 C15 15.8 16.9 14.8 19.2 15.5 C20.4 15.9 21.2 16.9 22.2 17.8 C23.4 18.9 24.9 19.3 26.7 18 C25.7 20.8 23.8 21.8 21.5 21.1 C20.3 20.7 19.5 19.7 18.5 18.8 C17.3 17.7 15.8 17.3 14 18.6 Z M15.3 23.2 C16.3 20.4 18.2 19.4 20.5 20.1 C21.7 20.5 22.5 21.5 23.5 22.4 C24.7 23.5 26.2 23.9 28 22.6 C27 25.4 25.1 26.4 22.8 25.7 C21.6 25.3 20.8 24.3 19.8 23.4 C18.6 22.3 17.1 21.9 15.3 23.2 Z" fill="#FFFFFF" />
+    <text x="91" y="24.5" class="label">TailwindCSS</text>
+  </g>
+
+  <g transform="translate(669, 14)">
+    <rect width="124" height="40" rx="20" fill="url(#pillBgDark)" stroke="url(#pillBorderDark)" stroke-width="1" />
+    <circle cx="21" cy="20" r="12.5" fill="url(#v5)" />
+    <circle cx="16.6" cy="15.8" r="2.4" fill="#FFFFFF" />
+    <circle cx="25.4" cy="15.8" r="2.4" fill="#FFFFFF" />
+    <circle cx="21" cy="21" r="5.8" fill="#FFFFFF" />
+    <circle cx="19" cy="19.8" r="0.95" fill="#9333EA" />
+    <circle cx="23" cy="19.8" r="0.95" fill="#9333EA" />
+    <ellipse cx="21" cy="22.3" rx="1.5" ry="1" fill="#9333EA" />
+    <text x="76" y="24.5" class="label">Zustand</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(26, 66)">
+    <rect width="138" height="40" rx="20" fill="url(#pillBgDark)" stroke="url(#pillBorderDark)" stroke-width="1" />
+    <circle cx="21" cy="20" r="12.5" fill="url(#v2)" />
+    <line x1="15.5" y1="25" x2="25.2" y2="15.3" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" />
+    <line x1="20.6" y1="25.5" x2="26.2" y2="19.9" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" />
+    <text x="83" y="24.5" class="label">Shadcn UI</text>
+  </g>
+
+  <g transform="translate(178, 66)">
+    <rect width="110" height="40" rx="20" fill="url(#pillBgDark)" stroke="url(#pillBorderDark)" stroke-width="1" />
+    <circle cx="21" cy="20" r="12.5" fill="url(#v1)" />
+    <path d="M15 14 L27 14 L21 20 L27 26 L15 26 Z" fill="#FFFFFF" />
+    <text x="69" y="24.5" class="label">Kotlin</text>
+  </g>
+
+  <g transform="translate(302, 66)">
+    <rect width="240" height="40" rx="20" fill="url(#pillBgDark)" stroke="url(#pillBorderDark)" stroke-width="1" />
+    <circle cx="21" cy="20" r="12.5" fill="url(#v3)" />
+    <polygon points="21,12.5 27.5,16.2 27.5,23.8 21,27.5 14.5,23.8 14.5,16.2" fill="none" stroke="#FFFFFF" stroke-width="1.55" stroke-linejoin="round" />
+    <polygon points="21,16.5 24.1,18.3 24.1,21.7 21,23.5 17.9,21.7 17.9,18.3" fill="#FFFFFF" />
+    <text x="134" y="24.5" class="label">Compose Multiplatform</text>
+  </g>
+
+  <g transform="translate(556, 66)">
+    <rect width="116" height="40" rx="20" fill="url(#pillBgDark)" stroke="url(#pillBorderDark)" stroke-width="1" />
+    <circle cx="21" cy="20" r="12.5" fill="url(#v4)" />
+    <path d="M22 12.6 L14.8 19.8 L17 22 L26.4 12.6 Z" fill="#FFFFFF" />
+    <path d="M22 19.4 L18.4 23 L22 26.6 L26.4 26.6 L22.8 23 L26.4 19.4 Z" fill="#FFFFFF" fill-opacity="0.9" />
+    <text x="72" y="24.5" class="label">Flutter</text>
+  </g>
+
+  <g transform="translate(686, 66)">
+    <rect width="176" height="40" rx="20" fill="url(#pillBgDark)" stroke="url(#pillBorderDark)" stroke-width="1" />
+    <circle cx="21" cy="20" r="12.5" fill="url(#v5)" />
+    <circle cx="21" cy="20" r="7" fill="none" stroke="#FFFFFF" stroke-width="1.4" />
+    <path d="M16.6 24.2 L16.6 16.1 L21 21.3 L25.4 16.1 L25.4 24.2" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="102" y="24.5" class="label">Material Design</text>
+  </g>
+</svg>

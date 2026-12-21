@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="20" viewBox="0 0 900 20">
+  <defs>
+    <linearGradient id="beamLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0" />
+      <stop offset="28%" stop-color="#A855F7" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.9" />
+      <stop offset="72%" stop-color="#E879F9" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#F0ABFC" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="80" y="9.5" width="740" height="1" rx="0.5" fill="url(#beamLight)" />
+  <path d="M450 4 L451.5 8.5 L456 10 L451.5 11.5 L450 16 L448.5 11.5 L444 10 L448.5 8.5 Z" fill="#8B5CF6" />
+</svg>

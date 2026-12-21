@@ -11,7 +11,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg" />
-  <img src="./assets/typing-light.svg" width="640" alt="Hi, I'm aquamarine-z" />
+  <img src="./assets/typing-light.svg" width="680" alt="Hi, I'm aquamarine-z" />
 </picture>
 
 *"Weaving colors into logic, breathing life into code, and crafting elegant universes pixel by pixel."*
@@ -46,22 +46,13 @@
 
 ### ✦  About Me
 
-ʕ•́ᴥ•̀ʔっ Hello there! I'm a **Front-End / Full-Stack Developer** deeply in love with the collision of technology and design.
+ʕ•́ᴥ•̀ʔっ Hello there! I'm a **Front-End / Full-Stack Developer** in love with where tech meets design.
 
-<table align="center">
-  <tr>
-    <td align="left"><strong>✦ Endless Exploration</strong></td>
-    <td align="left">Always on an adventurous journey, hunting down fascinating new technologies and creative frameworks.</td>
-  </tr>
-  <tr>
-    <td align="left"><strong>✦ Aesthetic Driven</strong></td>
-    <td align="left">Refusing the mundane—injecting vibrant colors, smooth interactions, and vitality into every line of code.</td>
-  </tr>
-  <tr>
-    <td align="left"><strong>✦ Capturing Sparks</strong></td>
-    <td align="left">Occasionally dropping thoughts on <a href="https://blog.aquamarinez.com/"><strong>主页 - Aqua</strong></a>, crystallizing fleeting moments of inspiration and technical epiphanies.</td>
-  </tr>
-</table>
+<p align="center">
+  ✦ <strong>Endless Exploration</strong> — Always chasing fascinating new technologies and creative frameworks.<br>
+  ✦ <strong>Aesthetic Driven</strong> — Injecting vibrant colors, smooth interactions, and life into every line of code.<br>
+  ✦ <strong>Capturing Sparks</strong> — Sharing thoughts and fleeting inspirations on <a href="https://blog.aquamarinez.com/"><strong>主页 - Aqua</strong></a>.
+</p>
 
 <br>
 
@@ -99,9 +90,9 @@
   </picture>
   &nbsp;
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aquamarine-z&layout=compact&hide_border=false&border_radius=14&bg_color=135%2C161128%2C23173C&border_color=C084FC&title_color=E879F9&text_color=F5F3FF" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aquamarine-z&layout=compact&hide_border=false&border_radius=14&bg_color=135%2CF5F3FF%2CFDF4FF&border_color=E9D5FF&title_color=9333EA&text_color=2E1065" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aquamarine-z&layout=compact&hide_border=false&border_radius=14&bg_color=135%2CF5F3FF%2CFDF4FF&border_color=E9D5FF&title_color=9333EA&text_color=2E1065" height="175" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aquamarine-z&layout=compact&hide_border=false&border_radius=14&bg_color=135%2C161128%2C23173C&border_color=A78BFA&title_color=C4B5FD&text_color=F5F3FF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aquamarine-z&layout=compact&hide_border=false&border_radius=14&bg_color=135%2CFAF5FF%2CF5F3FF&border_color=DDD6FE&title_color=7C3AED&text_color=2E1065" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aquamarine-z&layout=compact&hide_border=false&border_radius=14&bg_color=135%2CFAF5FF%2CF5F3FF&border_color=DDD6FE&title_color=7C3AED&text_color=2E1065" height="175" alt="Top Languages" />
   </picture>
 </p>
 

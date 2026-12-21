@@ -1,17 +1,17 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9%2C55:A855F7%2C100:E879F9&height=220&section=header&text=Welcome%20to%20my%20Universe&fontSize=42&fontColor=ffffff&fontAlignY=37&desc=Front-End%20%26%20Full-Stack%20Developer%20%C2%B7%20Blogger&descSize=16&descColor=F5F3FF&descAlignY=57&animation=fadeIn" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED%2C58:A855F7%2C100:E879F9&height=220&section=header&text=Welcome%20to%20my%20Universe&fontSize=42&fontColor=ffffff&fontAlignY=37&desc=Front-End%20%26%20Full-Stack%20Developer%20%C2%B7%20Blogger&descSize=16&descColor=FFFFFF&descAlignY=57&animation=fadeIn" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED%2C58:A855F7%2C100:E879F9&height=220&section=header&text=Welcome%20to%20my%20Universe&fontSize=42&fontColor=ffffff&fontAlignY=37&desc=Front-End%20%26%20Full-Stack%20Developer%20%C2%B7%20Blogger&descSize=16&descColor=FFFFFF&descAlignY=57&animation=fadeIn" width="100%" alt="Welcome to my Universe header banner" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img src="./assets/header-light.svg" width="100%" alt="Welcome to my Universe header banner" />
 </picture>
 
-## ✦  Welcome to my Universe  ✦
+<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=20&letterSpacing=1.4px&duration=3200&pause=1200&color=C4B5FD&center=true&vCenter=true&width=600&height=42&lines=%E2%9C%A6++Hi%2C+I%27m+aquamarine-z++%E2%9C%A6;Welcome+to+my+GitHub+Profile;Let%27s+craft+something+minimal+%26+luminous" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=20&letterSpacing=1.4px&duration=3200&pause=1200&color=7C3AED&center=true&vCenter=true&width=600&height=42&lines=%E2%9C%A6++Hi%2C+I%27m+aquamarine-z++%E2%9C%A6;Welcome+to+my+GitHub+Profile;Let%27s+craft+something+minimal+%26+luminous" />
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=20&letterSpacing=1.4px&duration=3200&pause=1200&color=7C3AED&center=true&vCenter=true&width=600&height=42&lines=%E2%9C%A6++Hi%2C+I%27m+aquamarine-z++%E2%9C%A6;Welcome+to+my+GitHub+Profile;Let%27s+craft+something+minimal+%26+luminous" alt="Typing intro" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/typing-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg" />
+  <img src="./assets/typing-light.svg" width="640" alt="Hi, I'm aquamarine-z" />
 </picture>
 
 *"Weaving colors into logic, breathing life into code, and crafting elegant universes pixel by pixel."*
@@ -126,14 +126,10 @@
 
 <br><br>
 
-<img src="https://media.tenor.com/J8tVtzg21hMAAAAi/peach-cat-cute.gif" width="110" alt="cute peach cat" />
-
-<br>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:E879F9%2C45:A855F7%2C100:6D28D9&height=105&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:E879F9%2C42:A855F7%2C100:7C3AED&height=105&section=footer" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E879F9%2C42:A855F7%2C100:7C3AED&height=105&section=footer" width="100%" alt="Footer wave" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img src="./assets/footer-light.svg" width="100%" alt="Footer wave" />
 </picture>
 
 </div>

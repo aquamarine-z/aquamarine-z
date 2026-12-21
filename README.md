@@ -104,8 +104,16 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=aquamarine-z&hide_border=false&border_radius=14&background=135%2C161128%2C23173C&border=A78BFA&stroke=3B2A63&ring=C084FC&fire=E879F9&currStreakNum=FFFFFF&currStreakLabel=C4B5FD&sideNums=DDD6FE&sideLabels=E9D5FF&dates=C4B5FD" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=aquamarine-z&hide_border=false&border_radius=14&background=135%2CFAF5FF%2CFDF4FF&border=DDD6FE&stroke=EDE9FE&ring=8B5CF6&fire=D946EF&currStreakNum=2E1065&currStreakLabel=7C3AED&sideNums=7C3AED&sideLabels=4C1D95&dates=6D28D9" />
-    <img src="https://streak-stats.demolab.com/?user=aquamarine-z&hide_border=false&border_radius=14&background=135%2CFAF5FF%2CFDF4FF&border=DDD6FE&stroke=EDE9FE&ring=8B5CF6&fire=D946EF&currStreakNum=2E1065&currStreakLabel=7C3AED&sideNums=7C3AED&sideLabels=4C1D95&dates=6D28D9" width="560" alt="GitHub Streak Stats" />
+    <img src="https://streak-stats.demolab.com/?user=aquamarine-z&hide_border=false&border_radius=14&background=135%2CFAF5FF%2CFDF4FF&border=DDD6FE&stroke=EDE9FE&ring=8B5CF6&fire=D946EF&currStreakNum=2E1065&currStreakLabel=7C3AED&sideNums=7C3AED&sideLabels=4C1D95&dates=6D28D9" height="175" alt="GitHub Streak Stats" />
   </picture>
+  &nbsp;
+  <a href="https://blog.aquamarinez.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/status-card-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/status-card-light.svg" />
+      <img src="./assets/status-card-light.svg" height="175" alt="Currently Status Card" />
+    </picture>
+  </a>
 </p>
 
 <br>

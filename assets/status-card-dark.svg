@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="293" height="175" viewBox="0 0 293 175">
+  <style>
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      fill: #C4B5FD;
+    }
+    .key {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      fill: #C4B5FD;
+    }
+    .val {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      fill: #F5F3FF;
+    }
+    .dot-ring {
+      animation: ping 2.8s ease-in-out infinite;
+      transform-origin: 266px 29px;
+    }
+    @keyframes ping {
+      0%, 100% { opacity: 0.25; transform: scale(1); }
+      50% { opacity: 0.7; transform: scale(1.45); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="cardBgD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161128" />
+      <stop offset="100%" stop-color="#23173C" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="292" height="174" rx="13" fill="url(#cardBgD)" stroke="#A78BFA" stroke-width="1" />
+
+  <text x="22" y="34" class="title">Currently</text>
+  <circle cx="266" cy="29" r="6" fill="#C4B5FD" class="dot-ring" />
+  <circle cx="266" cy="29" r="3.2" fill="#C084FC" />
+
+  <line x1="22" y1="49" x2="271" y2="49" stroke="#A78BFA" stroke-opacity="0.25" stroke-width="1" />
+
+  <text x="22" y="75" class="key">✦  Role</text>
+  <text x="90" y="75" class="val">Front-End &amp; Full-Stack</text>
+
+  <text x="22" y="101" class="key">✦  Focus</text>
+  <text x="90" y="101" class="val">Web · Compose · Flutter</text>
+
+  <text x="22" y="127" class="key">✦  Blog</text>
+  <text x="90" y="127" class="val">blog.aquamarinez.com</text>
+
+  <text x="22" y="153" class="key">✦  Vibe</text>
+  <text x="90" y="153" class="val">Minimal &amp; Luminous</text>
+</svg>

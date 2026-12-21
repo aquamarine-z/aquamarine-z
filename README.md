@@ -23,11 +23,11 @@
     <img src="https://komarev.com/ghpvc/?username=aquamarine-z&color=8B5CF6&style=flat&label=Profile+Views" alt="Profile Views" />
   </picture>
   &nbsp;
-  <a href="https://aquamarine-z.github.io/aqua-blog-fuwari/">
+  <a href="https://blog.aquamarinez.com/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Blog-Aqua%20Fuwari-C084FC?style=flat&logo=readme&logoColor=FFFFFF&labelColor=6D28D9" />
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Blog-Aqua%20Fuwari-A855F7?style=flat&logo=readme&logoColor=FFFFFF&labelColor=7C3AED" />
-      <img src="https://img.shields.io/badge/Blog-Aqua%20Fuwari-A855F7?style=flat&logo=readme&logoColor=FFFFFF&labelColor=7C3AED" alt="Personal Blog Aqua Fuwari" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Blog-Aqua-C084FC?style=flat&logo=readme&logoColor=FFFFFF&labelColor=6D28D9" />
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Blog-Aqua-A855F7?style=flat&logo=readme&logoColor=FFFFFF&labelColor=7C3AED" />
+      <img src="https://img.shields.io/badge/Blog-Aqua-A855F7?style=flat&logo=readme&logoColor=FFFFFF&labelColor=7C3AED" alt="主页 - Aqua" />
     </picture>
   </a>
 </p>
@@ -41,18 +41,27 @@
 <br>
 
 <p align="center">
-  <img src="./avatar.svg" width="152" height="152" alt="aquamarine-z Avatar" />
+  <img src="./avatar.svg" width="166" height="166" alt="aquamarine-z Avatar" />
 </p>
 
 ### ✦  About Me
 
 ʕ•́ᴥ•̀ʔっ Hello there! I'm a **Front-End / Full-Stack Developer** deeply in love with the collision of technology and design.
 
-**Endless Exploration** · Always on an adventurous journey, hunting down fascinating new technologies and creative frameworks.
-
-**Aesthetic Driven** · Refusing the mundane—injecting vibrant colors, smooth interactions, and vitality into every line of code.
-
-**Capturing Sparks** · Occasionally dropping thoughts on my [**Personal Blog**](https://aquamarine-z.github.io/aqua-blog-fuwari/), crystallizing fleeting moments of inspiration and technical epiphanies.
+<table align="center">
+  <tr>
+    <td align="left"><strong>✦ Endless Exploration</strong></td>
+    <td align="left">Always on an adventurous journey, hunting down fascinating new technologies and creative frameworks.</td>
+  </tr>
+  <tr>
+    <td align="left"><strong>✦ Aesthetic Driven</strong></td>
+    <td align="left">Refusing the mundane—injecting vibrant colors, smooth interactions, and vitality into every line of code.</td>
+  </tr>
+  <tr>
+    <td align="left"><strong>✦ Capturing Sparks</strong></td>
+    <td align="left">Occasionally dropping thoughts on <a href="https://blog.aquamarinez.com/"><strong>主页 - Aqua</strong></a>, crystallizing fleeting moments of inspiration and technical epiphanies.</td>
+  </tr>
+</table>
 
 <br>
 
@@ -116,11 +125,11 @@
 
 <br>
 
-<a href="https://aquamarine-z.github.io/aqua-blog-fuwari/">
+<a href="https://blog.aquamarinez.com/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/blog-button-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/blog-button-light.svg" />
-    <img src="./assets/blog-button-light.svg" width="340" alt="Step Into My Magic Shop - Personal Blog" />
+    <img src="./assets/blog-button-light.svg" width="340" alt="主页 - Aqua" />
   </picture>
 </a>
 
